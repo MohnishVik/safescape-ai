@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+streamlit
+scikit-learn
+networkx
+pydantic
+python-multipart
+requests
+sentence-transformers
+faiss-cpu
+ultralytics
+pdfkit
+jinja2

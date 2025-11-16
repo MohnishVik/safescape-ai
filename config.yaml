@@ -1,0 +1,5 @@
+retrieval_topk: 8
+rationale_similarity_threshold: 0.68
+max_llm_reruns: 2
+use_faiss: true
+use_openai: false

@@ -1,0 +1,4 @@
+- Run scripts/auto_setup_and_build.sh to download models and build FAISS index
+- Start backend: uvicorn backend.main:app --port 8000
+- Start UI: streamlit run streamlit_app/app.py
+- Run presets and verify output

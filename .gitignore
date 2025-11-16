@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Streamlit uploads and temp files
+uploads/
+*.mp4
+*.jpg
+*.png
+
+# Model weights
+*.pt
+*.onnx
+
+# FAISS index files
+*.index
+
+# Cache
+.cache/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

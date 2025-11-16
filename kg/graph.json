@@ -1,0 +1,81 @@
+{
+  "nodes": [
+    {
+      "id": "sharp_curve",
+      "type": "hazard"
+    },
+    {
+      "id": "faded_marking",
+      "type": "hazard"
+    },
+    {
+      "id": "pothole",
+      "type": "hazard"
+    },
+    {
+      "id": "shoulder_erosion",
+      "type": "hazard"
+    },
+    {
+      "id": "guardrail",
+      "type": "intervention"
+    },
+    {
+      "id": "chevron_signs",
+      "type": "intervention"
+    },
+    {
+      "id": "raised_markers",
+      "type": "intervention"
+    },
+    {
+      "id": "speed_management",
+      "type": "intervention"
+    },
+    {
+      "id": "zebra_crossing",
+      "type": "intervention"
+    },
+    {
+      "id": "shoulder_reconstruction",
+      "type": "intervention"
+    }
+  ],
+  "edges": [
+    {
+      "source": "sharp_curve",
+      "target": "chevron_signs",
+      "weight": 0.9
+    },
+    {
+      "source": "sharp_curve",
+      "target": "raised_markers",
+      "weight": 0.85
+    },
+    {
+      "source": "sharp_curve",
+      "target": "guardrail",
+      "weight": 0.6
+    },
+    {
+      "source": "faded_marking",
+      "target": "chevron_signs",
+      "weight": 0.8
+    },
+    {
+      "source": "faded_marking",
+      "target": "raised_markers",
+      "weight": 0.75
+    },
+    {
+      "source": "pothole",
+      "target": "shoulder_reconstruction",
+      "weight": 0.9
+    },
+    {
+      "source": "shoulder_erosion",
+      "target": "shoulder_reconstruction",
+      "weight": 0.95
+    }
+  ]
+}

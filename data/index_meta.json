@@ -1,0 +1,302 @@
+[
+  {
+    "clause_id": "IRC35-400",
+    "doc_id": "doc_0",
+    "source": "IRC35",
+    "title": "Lighting guidance 0"
+  },
+  {
+    "clause_id": "AustRoads-401",
+    "doc_id": "doc_1",
+    "source": "AustRoads",
+    "title": "Signage guidance 1"
+  },
+  {
+    "clause_id": "WHO-402",
+    "doc_id": "doc_2",
+    "source": "WHO",
+    "title": "Speed guidance 2"
+  },
+  {
+    "clause_id": "ManualX-403",
+    "doc_id": "doc_3",
+    "source": "ManualX",
+    "title": "Chevron guidance 3"
+  },
+  {
+    "clause_id": "IRC67-404",
+    "doc_id": "doc_4",
+    "source": "IRC67",
+    "title": "Speed guidance 4"
+  },
+  {
+    "clause_id": "IRC35-405",
+    "doc_id": "doc_5",
+    "source": "IRC35",
+    "title": "Chevron guidance 5"
+  },
+  {
+    "clause_id": "ManualX-406",
+    "doc_id": "doc_6",
+    "source": "ManualX",
+    "title": "Drainage guidance 6"
+  },
+  {
+    "clause_id": "AustRoads-407",
+    "doc_id": "doc_7",
+    "source": "AustRoads",
+    "title": "Pothole guidance 7"
+  },
+  {
+    "clause_id": "IRC35-408",
+    "doc_id": "doc_8",
+    "source": "IRC35",
+    "title": "Lighting guidance 8"
+  },
+  {
+    "clause_id": "IRC99-409",
+    "doc_id": "doc_9",
+    "source": "IRC99",
+    "title": "Guardrail guidance 9"
+  },
+  {
+    "clause_id": "WHO-410",
+    "doc_id": "doc_10",
+    "source": "WHO",
+    "title": "Speed guidance 10"
+  },
+  {
+    "clause_id": "WHO-411",
+    "doc_id": "doc_11",
+    "source": "WHO",
+    "title": "Signage guidance 11"
+  },
+  {
+    "clause_id": "ManualX-412",
+    "doc_id": "doc_12",
+    "source": "ManualX",
+    "title": "Pedestrian guidance 12"
+  },
+  {
+    "clause_id": "IRC-SP84-413",
+    "doc_id": "doc_13",
+    "source": "IRC-SP84",
+    "title": "Signage guidance 13"
+  },
+  {
+    "clause_id": "IRC-SP84-414",
+    "doc_id": "doc_14",
+    "source": "IRC-SP84",
+    "title": "Chevron guidance 14"
+  },
+  {
+    "clause_id": "IRC-SP84-415",
+    "doc_id": "doc_15",
+    "source": "IRC-SP84",
+    "title": "Shoulder guidance 15"
+  },
+  {
+    "clause_id": "IRC67-416",
+    "doc_id": "doc_16",
+    "source": "IRC67",
+    "title": "Drainage guidance 16"
+  },
+  {
+    "clause_id": "WHO-417",
+    "doc_id": "doc_17",
+    "source": "WHO",
+    "title": "Speed guidance 17"
+  },
+  {
+    "clause_id": "IRC67-418",
+    "doc_id": "doc_18",
+    "source": "IRC67",
+    "title": "Pothole guidance 18"
+  },
+  {
+    "clause_id": "IRC35-419",
+    "doc_id": "doc_19",
+    "source": "IRC35",
+    "title": "Drainage guidance 19"
+  },
+  {
+    "clause_id": "ManualX-420",
+    "doc_id": "doc_20",
+    "source": "ManualX",
+    "title": "Pothole guidance 20"
+  },
+  {
+    "clause_id": "IRC67-421",
+    "doc_id": "doc_21",
+    "source": "IRC67",
+    "title": "Chevron guidance 21"
+  },
+  {
+    "clause_id": "IRC99-422",
+    "doc_id": "doc_22",
+    "source": "IRC99",
+    "title": "Superelevation guidance 22"
+  },
+  {
+    "clause_id": "AustRoads-423",
+    "doc_id": "doc_23",
+    "source": "AustRoads",
+    "title": "Speed guidance 23"
+  },
+  {
+    "clause_id": "IRC-SP84-424",
+    "doc_id": "doc_24",
+    "source": "IRC-SP84",
+    "title": "Signage guidance 24"
+  },
+  {
+    "clause_id": "WHO-425",
+    "doc_id": "doc_25",
+    "source": "WHO",
+    "title": "Signage guidance 25"
+  },
+  {
+    "clause_id": "IRC99-426",
+    "doc_id": "doc_26",
+    "source": "IRC99",
+    "title": "Drainage guidance 26"
+  },
+  {
+    "clause_id": "IRC99-427",
+    "doc_id": "doc_27",
+    "source": "IRC99",
+    "title": "Drainage guidance 27"
+  },
+  {
+    "clause_id": "IRC35-428",
+    "doc_id": "doc_28",
+    "source": "IRC35",
+    "title": "Signage guidance 28"
+  },
+  {
+    "clause_id": "IRC35-429",
+    "doc_id": "doc_29",
+    "source": "IRC35",
+    "title": "Guardrail guidance 29"
+  },
+  {
+    "clause_id": "IRC99-430",
+    "doc_id": "doc_30",
+    "source": "IRC99",
+    "title": "Signage guidance 30"
+  },
+  {
+    "clause_id": "IRC67-431",
+    "doc_id": "doc_31",
+    "source": "IRC67",
+    "title": "Signage guidance 31"
+  },
+  {
+    "clause_id": "IRC67-432",
+    "doc_id": "doc_32",
+    "source": "IRC67",
+    "title": "Guardrail guidance 32"
+  },
+  {
+    "clause_id": "IRC35-433",
+    "doc_id": "doc_33",
+    "source": "IRC35",
+    "title": "Shoulder guidance 33"
+  },
+  {
+    "clause_id": "IRC99-434",
+    "doc_id": "doc_34",
+    "source": "IRC99",
+    "title": "Speed guidance 34"
+  },
+  {
+    "clause_id": "IRC35-435",
+    "doc_id": "doc_35",
+    "source": "IRC35",
+    "title": "Guardrail guidance 35"
+  },
+  {
+    "clause_id": "IRC35-436",
+    "doc_id": "doc_36",
+    "source": "IRC35",
+    "title": "Signage guidance 36"
+  },
+  {
+    "clause_id": "IRC35-437",
+    "doc_id": "doc_37",
+    "source": "IRC35",
+    "title": "Chevron guidance 37"
+  },
+  {
+    "clause_id": "IRC99-438",
+    "doc_id": "doc_38",
+    "source": "IRC99",
+    "title": "Speed guidance 38"
+  },
+  {
+    "clause_id": "AustRoads-439",
+    "doc_id": "doc_39",
+    "source": "AustRoads",
+    "title": "Pothole guidance 39"
+  },
+  {
+    "clause_id": "ManualX-440",
+    "doc_id": "doc_40",
+    "source": "ManualX",
+    "title": "Shoulder guidance 40"
+  },
+  {
+    "clause_id": "WHO-441",
+    "doc_id": "doc_41",
+    "source": "WHO",
+    "title": "Drainage guidance 41"
+  },
+  {
+    "clause_id": "IRC99-442",
+    "doc_id": "doc_42",
+    "source": "IRC99",
+    "title": "Speed guidance 42"
+  },
+  {
+    "clause_id": "ManualX-443",
+    "doc_id": "doc_43",
+    "source": "ManualX",
+    "title": "Guardrail guidance 43"
+  },
+  {
+    "clause_id": "IRC35-444",
+    "doc_id": "doc_44",
+    "source": "IRC35",
+    "title": "Superelevation guidance 44"
+  },
+  {
+    "clause_id": "IRC-SP84-445",
+    "doc_id": "doc_45",
+    "source": "IRC-SP84",
+    "title": "Pedestrian guidance 45"
+  },
+  {
+    "clause_id": "IRC35-446",
+    "doc_id": "doc_46",
+    "source": "IRC35",
+    "title": "Signage guidance 46"
+  },
+  {
+    "clause_id": "IRC99-447",
+    "doc_id": "doc_47",
+    "source": "IRC99",
+    "title": "Pothole guidance 47"
+  },
+  {
+    "clause_id": "WHO-448",
+    "doc_id": "doc_48",
+    "source": "WHO",
+    "title": "Speed guidance 48"
+  },
+  {
+    "clause_id": "IRC67-449",
+    "doc_id": "doc_49",
+    "source": "IRC67",
+    "title": "Speed guidance 49"
+  }
+]
